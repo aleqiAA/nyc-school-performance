@@ -1,5 +1,8 @@
 # NYC School Performance Pipeline
 
+## 🚀 Live Dashboard
+**[https://nyc-school-performance-hobnaltldhbda8bbq9pmyv.streamlit.app/](https://nyc-school-performance-hobnaltldhbda8bbq9pmyv.streamlit.app/)**
+
 A data pipeline analysing student academic performance across NYC schools — Regents exam scores and graduation rates by school and demographic group.
 
 ## Companion Project
