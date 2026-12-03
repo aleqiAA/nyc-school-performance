@@ -2,6 +2,9 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import matplotlib
+from pathlib import Path
+
+ROOT = Path(__file__).parent.parent
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from sklearn.ensemble import RandomForestRegressor
@@ -15,7 +18,7 @@ st.caption("2019 · Regents Exams + Graduation Rates + Attendance · NYC Open Da
 
 @st.cache_data
 def load():
-    df = pd.read_csv('data/cleaned/joined_2019.csv')
+    df = pd.read_csv(ROOT / 'data/cleaned/joined_2019.csv')
     grad = df.dropna(subset=['pct_grads'])
     return df, grad
 
